@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Secrets / Local Config
+appsettings.Development.json
+**/appsettings.Development.json
+
+# OS / Logs
+.DS_Store
+*.log
