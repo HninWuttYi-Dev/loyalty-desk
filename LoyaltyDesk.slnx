@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LoyaltyDesk.Domain/LoyaltyDesk.Domain.csproj" />
+  <Project Path="LoyaltyDesk.WebApi/LoyaltyDesk.WebApi.csproj" />
+</Solution>
